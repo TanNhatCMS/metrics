@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="302" class="">
+    <defs>
+        <style/>
+    </defs>
+    <style>@keyframes animation-gauge{0%{stroke-dasharray:0 329}}@keyframes animation-rainbow{0%,to{color:#7f00ff;fill:#7f00ff}14%{color:#a933ff;fill:#a933ff}29%{color:#007fff;fill:#007fff}43%{color:#00ff7f;fill:#00ff7f}57%{color:#ff0;fill:#ff0}71%{color:#ff7f00;fill:#ff7f00}86%{color:red;fill:red}}svg{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;font-size:14px;color:#777}h2{margin:8px 0 2px;padding:0;color:#0366d6;font-weight:400;font-size:16px}h2 svg{fill:currentColor}section&gt;.field{margin-left:5px;margin-right:5px}.field{display:flex;align-items:center;margin-bottom:2px;white-space:nowrap}.field svg{margin:0 8px;fill:#959da5;flex-shrink:0}.row{display:flex;flex-wrap:wrap}.row section{flex:1 1 0}:root{--color-calendar-graph-day-bg:#ebedf0;--color-calendar-graph-day-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-bg:#9be9a8;--color-calendar-graph-day-L2-bg:#40c463;--color-calendar-graph-day-L3-bg:#30a14e;--color-calendar-graph-day-L4-bg:#216e39;--color-calendar-halloween-graph-day-L1-bg:#ffee4a;--color-calendar-halloween-graph-day-L2-bg:#ffc501;--color-calendar-halloween-graph-day-L3-bg:#fe9600;--color-calendar-halloween-graph-day-L4-bg:#03001c;--color-calendar-winter-graph-day-L1-bg:#0a3069;--color-calendar-winter-graph-day-L2-bg:#0969da;--color-calendar-winter-graph-day-L3-bg:#54aeff;--color-calendar-winter-graph-day-L4-bg:#b6e3ff;--color-calendar-graph-day-L4-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L3-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L2-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-border:rgba(27,31,35,0.06)}#metrics-end{width:100%}</style>
+    <style/>
+    <foreignObject x="0" y="0" width="100%" height="100%">
+        <div xmlns="http://www.w3.org/1999/xhtml" xmlns:xlink="http://www.w3.org/1999/xlink" class="items-wrapper">
+            <section>
+                <h2 class="field">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                        <path d="M10.75 9a.75.75 0 000 1.5h1.5a.75.75 0 000-1.5h-1.5z"/>
+                        <path fill-rule="evenodd" d="M0 3.75C0 2.784.784 2 1.75 2h12.5c.966 0 1.75.784 1.75 1.75v8.5A1.75 1.75 0 0114.25 14H1.75A1.75 1.75 0 010 12.25v-8.5zm14.5 0V5h-13V3.75a.25.25 0 01.25-.25h12.5a.25.25 0 01.25.25zm0 2.75h-13v5.75c0 .138.112.25.25.25h12.5a.25.25 0 00.25-.25V6.5z"/>
+                    </svg>
+                    Stock prices for TSLA
+                </h2>
+                <div class="row">
+                    <section>
+                        <div class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M1.5 14.25c0 .138.112.25.25.25H4v-1.25a.75.75 0 01.75-.75h2.5a.75.75 0 01.75.75v1.25h2.25a.25.25 0 00.25-.25V1.75a.25.25 0 00-.25-.25h-8.5a.25.25 0 00-.25.25v12.5zM1.75 16A1.75 1.75 0 010 14.25V1.75C0 .784.784 0 1.75 0h8.5C11.216 0 12 .784 12 1.75v12.5c0 .085-.006.168-.018.25h2.268a.25.25 0 00.25-.25V8.285a.25.25 0 00-.111-.208l-1.055-.703a.75.75 0 11.832-1.248l1.055.703c.487.325.779.871.779 1.456v5.965A1.75 1.75 0 0114.25 16h-3.5a.75.75 0 01-.197-.026c-.099.017-.2.026-.303.026h-3a.75.75 0 01-.75-.75V14h-1v1.25a.75.75 0 01-.75.75h-3zM3 3.75A.75.75 0 013.75 3h.5a.75.75 0 010 1.5h-.5A.75.75 0 013 3.75zM3.75 6a.75.75 0 000 1.5h.5a.75.75 0 000-1.5h-.5zM3 9.75A.75.75 0 013.75 9h.5a.75.75 0 010 1.5h-.5A.75.75 0 013 9.75zM7.75 9a.75.75 0 000 1.5h.5a.75.75 0 000-1.5h-.5zM7 6.75A.75.75 0 017.75 6h.5a.75.75 0 010 1.5h-.5A.75.75 0 017 6.75zM7.75 3a.75.75 0 000 1.5h.5a.75.75 0 000-1.5h-.5z"/>
+                            </svg>
+                            Tesla, Inc.
+                        </div>
+                        <div class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M6 2a.75.75 0 01.696.471L10 10.731l1.304-3.26A.75.75 0 0112 7h3.25a.75.75 0 010 1.5h-2.742l-1.812 4.528a.75.75 0 01-1.392 0L6 4.77 4.696 8.03A.75.75 0 014 8.5H.75a.75.75 0 010-1.5h2.742l1.812-4.529A.75.75 0 016 2z"/>
+                            </svg>
+                            Valued at 238.83 USD
+                        </div>
+                    </section>
+                    <section>
+                        <div class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M4.75 0a.75.75 0 01.75.75V2h5V.75a.75.75 0 011.5 0V2h1.25c.966 0 1.75.784 1.75 1.75v10.5A1.75 1.75 0 0113.25 16H2.75A1.75 1.75 0 011 14.25V3.75C1 2.784 1.784 2 2.75 2H4V.75A.75.75 0 014.75 0zm0 3.5h8.5a.25.25 0 01.25.25V6h-11V3.75a.25.25 0 01.25-.25h2zm-2.25 4v6.75c0 .138.112.25.25.25h10.5a.25.25 0 00.25-.25V7.5h-11z"/>
+                            </svg>
+                            Today
+                        </div>
+                        <div class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M13.03 8.22a.75.75 0 010 1.06l-4.25 4.25a.75.75 0 01-1.06 0L3.47 9.28a.75.75 0 011.06-1.06l2.97 2.97V3.75a.75.75 0 011.5 0v7.44l2.97-2.97a.75.75 0 011.06 0z"/>
+                            </svg>
+                            -1.25 USD (-0.52%)
+                        </div>
+                    </section>
+                </div>
+                <div class="stock-chart">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="480" height="200">
+                        <g transform="translate(10,155)" fill="none" font-size="10" font-family="sans-serif" text-anchor="middle">
+                            <path class="domain" stroke="rgba(127, 127, 127, .8)" d="M10.5,0.5H460.5"/>
+                            <g class="tick" opacity="1" transform="translate(10.5,0)">
+                                <line stroke="currentColor" y2="6" stroke-opacity="0.5"/>
+                                <text fill="rgba(127, 127, 127, .8)" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">09 AM</text>
+                            </g>
+                            <g class="tick" opacity="1" transform="translate(38.62548828972726,0)">
+                                <line stroke="currentColor" y2="6" stroke-opacity="0.5"/>
+                                <text fill="rgba(127, 127, 127, .8)" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">10 AM</text>
+                            </g>
+                            <g class="tick" opacity="1" transform="translate(66.7509765794545,0)">
+                                <line stroke="currentColor" y2="6" stroke-opacity="0.5"/>
+                                <text fill="rgba(127, 127, 127, .8)" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">11 AM</text>
+                            </g>
+                            <g class="tick" opacity="1" transform="translate(94.87646486918175,0)">
+                                <line stroke="currentColor" y2="6" stroke-opacity="0.5"/>
+                                <text fill="rgba(127, 127, 127, .8)" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">12 PM</text>
+                            </g>
+                            <g class="tick" opacity="1" transform="translate(123.00195315890902,0)">
+                                <line stroke="currentColor" y2="6" stroke-opacity="0.5"/>
+                                <text fill="rgba(127, 127, 127, .8)" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">01 PM</text>
+                            </g>
+                            <g class="tick" opacity="1" transform="translate(151.12744144863623,0)">
+                                <line stroke="currentColor" y2="6" stroke-opacity="0.5"/>
+                                <text fill="rgba(127, 127, 127, .8)" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">02 PM</text>
+                            </g>
+                            <g class="tick" opacity="1" transform="translate(179.25292973836352,0)">
+                                <line stroke="currentColor" y2="6" stroke-opacity="0.5"/>
+                                <text fill="rgba(127, 127, 127, .8)" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">03 PM</text>
+                            </g>
+                            <g class="tick" opacity="1" transform="translate(207.37841802809078,0)">
+                                <line stroke="currentColor" y2="6" stroke-opacity="0.5"/>
+                                <text fill="rgba(127, 127, 127, .8)" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">04 PM</text>
+                            </g>
+                            <g class="tick" opacity="1" transform="translate(235.50390631781804,0)">
+                                <line stroke="currentColor" y2="6" stroke-opacity="0.5"/>
+                                <text fill="rgba(127, 127, 127, .8)" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">05 PM</text>
+                            </g>
+                            <g class="tick" opacity="1" transform="translate(263.6293946075453,0)">
+                                <line stroke="currentColor" y2="6" stroke-opacity="0.5"/>
+                                <text fill="rgba(127, 127, 127, .8)" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">06 PM</text>
+                            </g>
+                            <g class="tick" opacity="1" transform="translate(291.75488289727247,0)">
+                                <line stroke="currentColor" y2="6" stroke-opacity="0.5"/>
+                                <text fill="rgba(127, 127, 127, .8)" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">07 PM</text>
+                            </g>
+                            <g class="tick" opacity="1" transform="translate(319.88037118699975,0)">
+                                <line stroke="currentColor" y2="6" stroke-opacity="0.5"/>
+                                <text fill="rgba(127, 127, 127, .8)" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">08 PM</text>
+                            </g>
+                            <g class="tick" opacity="1" transform="translate(348.00585947672704,0)">
+                                <line stroke="currentColor" y2="6" stroke-opacity="0.5"/>
+                                <text fill="rgba(127, 127, 127, .8)" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">09 PM</text>
+                            </g>
+                            <g class="tick" opacity="1" transform="translate(376.13134776645427,0)">
+                                <line stroke="currentColor" y2="6" stroke-opacity="0.5"/>
+                                <text fill="rgba(127, 127, 127, .8)" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">10 PM</text>
+                            </g>
+                            <g class="tick" opacity="1" transform="translate(404.25683605618156,0)">
+                                <line stroke="currentColor" y2="6" stroke-opacity="0.5"/>
+                                <text fill="rgba(127, 127, 127, .8)" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">11 PM</text>
+                            </g>
+                            <g class="tick" opacity="1" transform="translate(432.3823243459088,0)">
+                                <line stroke="currentColor" y2="6" stroke-opacity="0.5"/>
+                                <text fill="rgba(127, 127, 127, .8)" y="9" dy="0.71em" transform="translate(-5,5) rotate(-45)" style="text-anchor: end;">Sat 02</text>
+                            </g>
+                        </g>
+                        <g transform="translate(10,10)" fill="none" font-size="10" font-family="sans-serif" text-anchor="start">
+                            <g class="tick" opacity="1" transform="translate(0,48.26761487480233)">
+                                <line stroke="currentColor" x2="460" stroke-opacity="0.5" stroke-dasharray="2,2"/>
+                                <text fill="rgba(127, 127, 127, .8)" x="0" dy="-4">238</text>
+                            </g>
+                            <g class="tick" opacity="1" transform="translate(0,86.54808145952572)">
+                                <line stroke="currentColor" x2="460" stroke-opacity="0.5" stroke-dasharray="2,2"/>
+                                <text fill="rgba(127, 127, 127, .8)" x="0" dy="-4">236</text>
+                            </g>
+                            <g class="tick" opacity="1" transform="translate(0,124.82854804424913)">
+                                <line stroke="currentColor" x2="460" stroke-opacity="0.5" stroke-dasharray="2,2"/>
+                                <text fill="rgba(127, 127, 127, .8)" x="0" dy="-4">234</text>
+                            </g>
+                        </g>
+                        <path transform="translate(10,10)" d="M10,85.665L12.344,74.373L14.688,75.33L17.031,65.185L19.375,52.553L21.719,53.51L24.063,38.772L26.407,28.819L28.75,47.193L31.094,44.897L33.438,34.369L35.782,43.174L38.125,45.854L40.469,42.026L42.813,39.729L45.157,44.705L47.501,49.299L49.844,54.85L52.188,49.107L54.532,51.787L56.876,51.978L59.22,48.916L61.563,50.256L63.907,49.299L66.251,51.213L68.595,51.596L70.939,53.892L73.282,54.658L75.626,55.041L77.97,57.721L80.314,59.635L82.658,68.822L85.001,69.587L87.345,67.099L89.689,62.123L92.033,65.759L94.376,76.095L96.72,85.474L99.064,87.771L101.408,94.278L103.752,95.618L106.095,83.177L108.439,87.005L110.783,98.106L113.127,103.274L115.471,118.586L117.814,118.012L120.158,112.844L122.502,113.227L124.846,110.93L127.19,115.428L129.533,108.059L131.877,102.317L134.221,103.657L136.565,110.548L138.908,106.911L141.252,112.27L143.596,117.821L145.94,114.95L148.284,118.012L150.627,144.043L152.971,139.832L155.315,145L164.69,144.043L167.034,116.1L169.378,132.561L171.722,120.022L174.065,102.03L176.409,111.315L178.753,99.829L181.097,94.853L183.441,107.964L185.784,120.883L188.128,117.821L190.472,138.588L192.816,133.386L195.159,136.195L197.503,124.713L199.847,106.911L202.191,119.926L204.535,105.858L206.878,78.966L209.222,74.135L211.566,55.311L213.91,60.687L216.254,70.162L218.597,67.099L220.941,66.429L223.285,78.834L225.629,75.138L227.973,67.291L230.316,55.806L232.66,60.4L235.004,50.208L237.348,32.218L239.691,30.35L242.035,40.123L244.379,33.03L246.723,19.536L249.067,18.207L251.41,12.129L253.754,10L256.098,22.311L258.442,22.885L260.786,34.082L263.129,31.403L265.473,30.829L267.817,27.481L270.161,17.909L272.505,17.43L274.848,30.35L277.192,32.647L279.536,48.725L281.88,46.906L284.224,51.978L286.567,56.892L288.911,62.563L291.255,63.367L293.599,72.458L295.942,61.549L298.286,64.994L300.63,55.998L302.974,46.332L305.318,54.467L307.661,47.768L310.005,46.569L312.349,52.17L314.693,39.442L317.037,35.518L319.38,33.391L321.724,42.429L324.068,53.023L326.412,48.143L328.756,48.409L331.099,35.246L333.443,30.924L335.787,37.815L338.131,42.983L340.474,42.288L342.818,44.323L345.162,32.647L347.506,29.967L349.85,34.944L352.193,21.163L354.537,20.876L356.881,21.737L359.225,24.799L361.569,27.67L363.912,24.799L366.256,25.374L368.6,29.584L370.944,28.053L373.288,30.159L375.631,33.03L377.975,30.159L380.319,29.893L382.663,29.393L385.007,29.584L387.35,30.541L389.694,31.116L392.038,26.713L394.382,26.905L396.725,27.479L399.069,28.914L401.413,29.584L403.757,27.096L406.101,29.297L408.444,28.819L410.788,29.584L413.132,29.871L415.476,29.967L417.82,31.116L420.163,30.159L422.507,29.393L424.851,29.584L427.195,29.393L429.539,29.776L431.882,29.584L434.226,29.776L436.57,31.307L438.914,29.584L441.257,29.202L443.601,30.733L445.945,30.733L448.289,28.819L450.633,29.01L452.976,20.206L455.32,22.503L457.664,21.928L460,21.928" fill="transparent" stroke="#87ceeb" stroke-width="2"/>
+                        <path transform="translate(10,10)" d="M10,145L12.344,145L14.688,145L17.031,145L19.375,145L21.719,145L24.063,145L26.407,145L28.75,145L31.094,145L33.438,145L35.782,145L38.125,145L40.469,145L42.813,145L45.157,145L47.501,145L49.844,145L52.188,145L54.532,145L56.876,145L59.22,145L61.563,145L63.907,145L66.251,145L68.595,145L70.939,145L73.282,145L75.626,145L77.97,145L80.314,145L82.658,145L85.001,145L87.345,145L89.689,145L92.033,145L94.376,145L96.72,145L99.064,145L101.408,145L103.752,145L106.095,145L108.439,145L110.783,145L113.127,145L115.471,145L117.814,145L120.158,145L122.502,145L124.846,145L127.19,145L129.533,145L131.877,145L134.221,145L136.565,145L138.908,145L141.252,145L143.596,145L145.94,145L148.284,145L150.627,145L152.971,145L155.315,145L164.69,145L167.034,145L169.378,145L171.722,145L174.065,145L176.409,145L178.753,145L181.097,145L183.441,145L185.784,145L188.128,145L190.472,145L192.816,145L195.159,145L197.503,145L199.847,145L202.191,145L204.535,145L206.878,145L209.222,145L211.566,145L213.91,145L216.254,145L218.597,145L220.941,145L223.285,145L225.629,145L227.973,145L230.316,145L232.66,145L235.004,145L237.348,145L239.691,145L242.035,145L244.379,145L246.723,145L249.067,145L251.41,145L253.754,145L256.098,145L258.442,145L260.786,145L263.129,145L265.473,145L267.817,145L270.161,145L272.505,145L274.848,145L277.192,145L279.536,145L281.88,145L284.224,145L286.567,145L288.911,145L291.255,145L293.599,145L295.942,145L298.286,145L300.63,145L302.974,145L305.318,145L307.661,145L310.005,145L312.349,145L314.693,145L317.037,145L319.38,145L321.724,145L324.068,145L326.412,145L328.756,145L331.099,145L333.443,145L335.787,145L338.131,145L340.474,145L342.818,145L345.162,145L347.506,145L349.85,145L352.193,145L354.537,145L356.881,145L359.225,145L361.569,145L363.912,145L366.256,145L368.6,145L370.944,145L373.288,145L375.631,145L377.975,145L380.319,145L382.663,145L385.007,145L387.35,145L389.694,145L392.038,145L394.382,145L396.725,145L399.069,145L401.413,145L403.757,145L406.101,145L408.444,145L410.788,145L413.132,145L415.476,145L417.82,145L420.163,145L422.507,145L424.851,145L427.195,145L429.539,145L431.882,145L434.226,145L436.57,145L438.914,145L441.257,145L443.601,145L445.945,145L448.289,145L450.633,145L452.976,145L455.32,145L457.664,145L460,145L460,21.928L457.664,21.928L455.32,22.503L452.976,20.206L450.633,29.01L448.289,28.819L445.945,30.733L443.601,30.733L441.257,29.202L438.914,29.584L436.57,31.307L434.226,29.776L431.882,29.584L429.539,29.776L427.195,29.393L424.851,29.584L422.507,29.393L420.163,30.159L417.82,31.116L415.476,29.967L413.132,29.871L410.788,29.584L408.444,28.819L406.101,29.297L403.757,27.096L401.413,29.584L399.069,28.914L396.725,27.479L394.382,26.905L392.038,26.713L389.694,31.116L387.35,30.541L385.007,29.584L382.663,29.393L380.319,29.893L377.975,30.159L375.631,33.03L373.288,30.159L370.944,28.053L368.6,29.584L366.256,25.374L363.912,24.799L361.569,27.67L359.225,24.799L356.881,21.737L354.537,20.876L352.193,21.163L349.85,34.944L347.506,29.967L345.162,32.647L342.818,44.323L340.474,42.288L338.131,42.983L335.787,37.815L333.443,30.924L331.099,35.246L328.756,48.409L326.412,48.143L324.068,53.023L321.724,42.429L319.38,33.391L317.037,35.518L314.693,39.442L312.349,52.17L310.005,46.569L307.661,47.768L305.318,54.467L302.974,46.332L300.63,55.998L298.286,64.994L295.942,61.549L293.599,72.458L291.255,63.367L288.911,62.563L286.567,56.892L284.224,51.978L281.88,46.906L279.536,48.725L277.192,32.647L274.848,30.35L272.505,17.43L270.161,17.909L267.817,27.481L265.473,30.829L263.129,31.403L260.786,34.082L258.442,22.885L256.098,22.311L253.754,10L251.41,12.129L249.067,18.207L246.723,19.536L244.379,33.03L242.035,40.123L239.691,30.35L237.348,32.218L235.004,50.208L232.66,60.4L230.316,55.806L227.973,67.291L225.629,75.138L223.285,78.834L220.941,66.429L218.597,67.099L216.254,70.162L213.91,60.687L211.566,55.311L209.222,74.135L206.878,78.966L204.535,105.858L202.191,119.926L199.847,106.911L197.503,124.713L195.159,136.195L192.816,133.386L190.472,138.588L188.128,117.821L185.784,120.883L183.441,107.964L181.097,94.853L178.753,99.829L176.409,111.315L174.065,102.03L171.722,120.022L169.378,132.561L167.034,116.1L164.69,144.043L155.315,145L152.971,139.832L150.627,144.043L148.284,118.012L145.94,114.95L143.596,117.821L141.252,112.27L138.908,106.911L136.565,110.548L134.221,103.657L131.877,102.317L129.533,108.059L127.19,115.428L124.846,110.93L122.502,113.227L120.158,112.844L117.814,118.012L115.471,118.586L113.127,103.274L110.783,98.106L108.439,87.005L106.095,83.177L103.752,95.618L101.408,94.278L99.064,87.771L96.72,85.474L94.376,76.095L92.033,65.759L89.689,62.123L87.345,67.099L85.001,69.587L82.658,68.822L80.314,59.635L77.97,57.721L75.626,55.041L73.282,54.658L70.939,53.892L68.595,51.596L66.251,51.213L63.907,49.299L61.563,50.256L59.22,48.916L56.876,51.978L54.532,51.787L52.188,49.107L49.844,54.85L47.501,49.299L45.157,44.705L42.813,39.729L40.469,42.026L38.125,45.854L35.782,43.174L33.438,34.369L31.094,44.897L28.75,47.193L26.407,28.819L24.063,38.772L21.719,53.51L19.375,52.553L17.031,65.185L14.688,75.33L12.344,74.373L10,85.665Z" fill="rgba(88, 166, 255, .1)"/>
+                    </svg>
+                </div>
+            </section>
+        </div>
+        <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
+    </foreignObject>
+</svg>
